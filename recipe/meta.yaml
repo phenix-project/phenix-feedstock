@@ -1,4 +1,4 @@
-{% set version = "dev.6262" %}
+{% set version = "2026.11" %}
 
 package:
   name: chem_data
