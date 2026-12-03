@@ -87,7 +87,8 @@ jobs:
         vm_image: ubuntu-latest
         CONFIG_SHORT: linux_aarch64_python3.13.____cp313
   timeoutInMinutes: 360
-  variables: {}
+  variables:
+  - group: anaconda-org
 
   steps:
   - script: |
