@@ -46,9 +46,7 @@ jobs:
         CONFIG_SHORT: win_64_python3.13.____cp313
   timeoutInMinutes: 360
   variables:
-  - name: UPLOAD_TEMP
-    value: D:\\tmp
-  - group: anaconda-org
+    UPLOAD_TEMP: D:\\tmp
 
   steps:
     - bash: |
