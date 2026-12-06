@@ -46,7 +46,8 @@ jobs:
         CONFIG_SHORT: win_64_python3.13.____cp313
   timeoutInMinutes: 360
   variables:
-    UPLOAD_TEMP: D:\\tmp
+  - name: UPLOAD_TEMP
+    value: D:\\tmp
 
   steps:
     - bash: |

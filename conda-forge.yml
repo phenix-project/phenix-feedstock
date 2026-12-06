@@ -1,6 +1,7 @@
 azure:
   user_or_org: phenix-release
   project_name: feedstock-builds
+  project_id: 6f3733fe-12bf-4b87-be54-479a33b48b29
 build_platform:
   linux_aarch64: linux_64
   osx_arm64: osx_64
