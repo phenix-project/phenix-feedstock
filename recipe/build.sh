@@ -44,15 +44,8 @@ cd ../../../..
 # move chem_data manually to avoid copy
 mv ./modules/chem_data ${SP_DIR}
 
-# clean source cache
-ARTIFACT_DIR=/home/conda/feedstock_root/build_artifacts
-SUBDIR=linux-64
-if [[ ! -z "$MACOSX_DEPLOYMENT_TARGET" ]]; then
-  ARTIFACT_DIR=/Users/runner/miniforge3/conda-bld/
-  SUBDIR=osx-64
-  if [[ "$CC" == *"arm64"* ]]; then
-    SUBDIR=osx-arm64
-  fi
-fi
-cd ${ARTIFACT_DIR}/src_cache
-rm -fr *
+# remove the downloaded source to save disk space; SRC_DIR is
+# <conda-bld>/<name>_<timestamp>/work, so the cache is found wherever
+# conda-smithy puts the build workspace
+SRC_CACHE=$(dirname "$(dirname "${SRC_DIR}")")/src_cache
+rm -fv "${SRC_CACHE}"/phenix*.zip
