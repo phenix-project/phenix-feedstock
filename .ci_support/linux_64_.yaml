@@ -28,8 +28,6 @@ libboost_python_devel:
 - '1.90'
 libpng:
 - '1.6'
-libsvm:
-- '337'
 libtiff:
 - '4.7'
 msgpack_cxx:
@@ -41,9 +39,9 @@ pin_run_as_build:
     min_pin: x.x
     max_pin: x.x
 python:
-- 3.11.* *_cpython
+- 3.14.* *_cp314
 target_platform:
-- linux-aarch64
+- linux-64
 zip_keys:
 - - c_compiler_version
   - cxx_compiler_version
